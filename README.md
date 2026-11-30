@@ -2,7 +2,7 @@
 
 <p align="center">
 Kotlin developer and independent product builder creating thoughtful apps, sites, and browser extensions.<br>
-<sub>45k+ extension users · 50k+ downloads on Animal Help Now</sub>
+<sub>50k+ extension users · 50k+ downloads on Animal Help Now</sub>
 </p>
 
 <p align="center">
@@ -34,13 +34,13 @@ Kotlin developer and independent product builder creating thoughtful apps, sites
 
 ## Browser Extensions
 
-Together, these three open-source extensions help more than **45k users** take back control of their browsing experience.
+Together, these three open-source extensions help more than **50k users** take back control of their browsing experience.
 
-- 📺 **Paramount Quality+** — *30k+ users*<br>
+- 📺 **Paramount Quality+** — *33k+ users*<br>
   Gives users explicit control over video resolution, bitrate, available representations, and maximum quality for both on-demand videos and live streams on Paramount+.<br>
   [Chrome](https://chromewebstore.google.com/detail/paramount-quality+/jdhjjddhdmhphkfgcfclekdngihnoann) · [Firefox](https://addons.mozilla.org/en-US/firefox/addon/paramount-quality/) · [Edge](https://microsoftedge.microsoft.com/addons/detail/paramount-quality/cpaekgjghoegidknadojliokbcldohjb) · [Opera](https://addons.opera.com/en/extensions/details/paramount-quality/) · [Whale](https://store.whale.naver.com/detail/lgkdongnlhpcjjopojpoabfkhcoenolg) · [Safari](https://apps.apple.com/us/app/paramount-quality/id6806901993) · [GitHub](https://github.com/Chaseos/ParamountQualityPlus)
 
-- ⏩ **Simple Video Speed Controller** — *10k+ users*<br>
+- ⏩ **Simple Video Speed Controller** — *12k+ users*<br>
   Speed up or slow down HTML5 video with presets, precise adjustments, per-site memory, and keyboard shortcuts.<br>
   [Chrome](https://chromewebstore.google.com/detail/simple-video-speed-contro/kcjfpmjkbkhgojilpihplkedadndnked) · [Firefox](https://addons.mozilla.org/en-US/firefox/addon/simple-video-speed-controller/) · [Edge](https://microsoftedge.microsoft.com/addons/detail/simple-video-speed-contro/mnmagmdfgdjhbfkdnonnhkfnbnjpehja) · [Opera](https://addons.opera.com/en/extensions/details/simple-video-speed-controller/) · [Whale](https://store.whale.naver.com/detail/fkcbnblnjclbfnkkhnmoaelklgfiigbc) · [Safari](https://apps.apple.com/us/app/simple-video-speed-controller/id6806633069) · [GitHub](https://github.com/Chaseos/SimpleVideoSpeedController)
 
