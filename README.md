@@ -1,14 +1,14 @@
 <h1 align="center">Hi 👋, I'm Chase!</h1>
-<h3 align="center">📱 Kotlin developer and independent product builder creating thoughtful mobile apps and practical browser extensions.</h3>
 
 <p align="center">
-<a href="https://chaseos.app">🌐 Explore my work</a>
+Kotlin developer and independent product builder creating thoughtful apps, sites, and browser extensions.<br>
+<sub>45k+ extension users · 50k+ downloads on Animal Help Now</sub>
 </p>
 
 <p align="center">
-<a href="https://ko-fi.com/chaseos" target="_blank">
-<img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support me on Ko-fi" />
-</a>
+<a href="https://chaseos.app"><strong>Explore my work</strong></a>
+&nbsp;·&nbsp;
+<a href="https://ko-fi.com/chaseos"><img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support me on Ko-fi" align="middle" /></a>
 </p>
 
 ## Apps & Sites
