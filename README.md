@@ -50,7 +50,7 @@ Together, these three open-source extensions help more than **50k users** take b
 
 ## Volunteer Work
 
-- 🐿️ **Animal Help Now** — [App Store](https://apps.apple.com/us/app/animal-help-now/id511153457) · [Google Play](https://play.google.com/store/apps/details?id=org.ahnow)<br>
+- 🐿️ **[Animal Help Now](https://ahnow.org/)** — [App Store](https://apps.apple.com/us/app/animal-help-now/id511153457) · [Google Play](https://play.google.com/store/apps/details?id=org.ahnow)<br>
   I rewrote and redesigned the app from scratch, replacing the legacy native codebases with one Kotlin Multiplatform app. I owned product direction, UX research, visual design, architecture, implementation, testing, and release. It helps people across the U.S. find animal emergency resources as quickly as possible.<br>
   <sub>Launched June 2026 · 50k+ downloads</sub>
 
