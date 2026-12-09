@@ -2,7 +2,7 @@
 
 <p align="center">
 Kotlin developer and independent product builder creating thoughtful apps, sites, and browser extensions.<br>
-<sub>50k+ extension users · 50k+ downloads on Animal Help Now</sub>
+<sub>50k+ extension users · 200k+ downloads on Animal Help Now</sub>
 </p>
 
 <p align="center">
